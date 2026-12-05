@@ -4,6 +4,16 @@ A web-based security assessment tool that analyses a website's public security p
 
 Built as my final year project for the BSc (Hons) Computer Networking and IT Security (Islington College / London Metropolitan University, 2024).
 
+## Screenshots
+
+**A site with strong security: github.com scores 87.5%**
+
+![SafeSite Assurance scan of github.com scoring 87.5%](docs/screenshots/strong-site-github.png)
+
+**A deliberately insecure test site: demo.testfire.net scores 0%**
+
+![SafeSite Assurance scan of demo.testfire.net scoring 0%](docs/screenshots/weak-site-testfire.png)
+
 ## What it checks
 
 | Check | What it looks at | Points |
