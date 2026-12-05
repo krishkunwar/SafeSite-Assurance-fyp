@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+
+# Flask instance folder (local database and config)
+instance/
+*.db
+
+# Environment and editor files
+.env
+.vscode/
+.idea/
+.DS_Store
